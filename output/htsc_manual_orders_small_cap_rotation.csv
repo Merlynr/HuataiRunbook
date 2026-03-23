@@ -1,0 +1,4 @@
+﻿market,symbol,side,quantity,limit_price,reason
+SZ,002415,买入,300,45.80,small_cap_rotation score=0.72 expected_return=3.62%
+SH,601899,买入,800,18.60,small_cap_rotation score=0.60 expected_return=2.76%
+SZ,000001,卖出,500,12.20,not_in_target_book

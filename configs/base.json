@@ -1,0 +1,36 @@
+﻿{
+  "account": {
+    "account_id": "demo_htsc",
+    "initial_cash": 50000,
+    "min_cash_buffer": 5000,
+    "max_single_position_pct": 0.2,
+    "max_total_position_pct": 0.9,
+    "lot_size": 100
+  },
+  "strategy": {
+    "name": "small_cap_rotation",
+    "top_n": 3,
+    "min_score": 0.55,
+    "min_expected_return_pct": 0.02,
+    "max_price": 120.0,
+    "min_position_value": 6000,
+    "target_position_pct": 0.6,
+    "rebalance_threshold_pct": 0.05
+  },
+  "risk": {
+    "max_orders_per_day": 6,
+    "max_order_value": 16000,
+    "blocked_symbols": []
+  },
+  "data": {
+    "account_snapshot_path": "F:/project/codex/A/data/account_snapshot.json",
+    "market_snapshot_path": "F:/project/codex/A/data/market_snapshot.csv",
+    "use_sample_if_missing": true
+  },
+  "execution": {
+    "plan_dir": "F:/project/codex/A/output",
+    "broker": "htsc_manual",
+    "export_dir": "F:/project/codex/A/output",
+    "oms_file": "F:/project/codex/A/output/manual_oms_orders.json"
+  }
+}

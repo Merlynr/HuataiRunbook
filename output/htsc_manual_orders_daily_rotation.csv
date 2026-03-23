@@ -1,0 +1,2 @@
+﻿market,symbol,side,quantity,limit_price,reason
+SZ,000001,卖出,500,12.20,not_in_target_book
